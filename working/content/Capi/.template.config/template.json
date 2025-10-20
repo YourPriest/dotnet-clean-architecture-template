@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "Vladimir Grigoryan",
+  "classifications": [
+    "Web",
+    "Clean Architecture Project",
+    "API",
+    "Microservice"
+  ],
+  "identity": "iksergey.cleanarchitecture.template",
+  "name": "Clean Architecture Project by Vladimir Grigoryan",
+  "description": "Микросервис с Clean Architecture. Author: Vladimir Grigoryan",
+  "shortName": "Capi",
+  "sourceName": "Capi",
+  "preferNameDirectory": true,
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  }
+}
